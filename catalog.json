@@ -3848,11 +3848,243 @@
     "photoUrl": "./images/488.jpg"
   },
   {
-    "id": 488,
-    "name": "0",
-    "category": "0",
+    "id": 489,
+    "name": "Черри бренди",
+    "category": "Роза",
     "description": "",
-    "price": 0,
+    "price": 350,
     "photoUrl": "./images/489.jpg"
+  },
+  {
+    "id": 490,
+    "name": "Шарлен де Монако",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/490.jpg"
+  },
+  {
+    "id": 491,
+    "name": "Голден мустард",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/491.jpg"
+  },
+  {
+    "id": 492,
+    "name": "Джумилия",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/492.jpg"
+  },
+  {
+    "id": 493,
+    "name": "Мохана",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/493.jpg"
+  },
+  {
+    "id": 494,
+    "name": "Каралуна пионовидная",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/494.jpg"
+  },
+  {
+    "id": 495,
+    "name": "Майзер",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/495.jpg"
+  },
+  {
+    "id": 496,
+    "name": "Лимбо",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/496.jpg"
+  },
+  {
+    "id": 497,
+    "name": "Эшли",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/497.jpg"
+  },
+  {
+    "id": 498,
+    "name": "Черри Лав",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/498.jpg"
+  },
+  {
+    "id": 499,
+    "name": "Аква",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/499.jpg"
+  },
+  {
+    "id": 500,
+    "name": "Аваланж",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/500.jpg"
+  },
+  {
+    "id": 501,
+    "name": "Мияби",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/501.jpg"
+  },
+  {
+    "id": 502,
+    "name": "Принц Монако",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/502.jpg"
+  },
+  {
+    "id": 503,
+    "name": "Альянс",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/503.jpg"
+  },
+  {
+    "id": 504,
+    "name": "Пешенс шраб",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/504.jpg"
+  },
+  {
+    "id": 505,
+    "name": "Перпл Лодж шраб",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/505.jpg"
+  },
+  {
+    "id": 506,
+    "name": "Перпл Эден флорибунда",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/506.jpg"
+  },
+  {
+    "id": 507,
+    "name": "Дарк леди шраб",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/507.jpg"
+  },
+  {
+    "id": 508,
+    "name": "Алан Сушонч",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/508.jpg"
+  },
+  {
+    "id": 509,
+    "name": "Дарк Вау",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/509.jpg"
+  },
+  {
+    "id": 510,
+    "name": "А. Кентская шраб",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/510.jpg"
+  },
+  {
+    "id": 511,
+    "name": "В. Шекспир шраб",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/511.jpg"
+  },
+  {
+    "id": 512,
+    "name": "Астрид Графин",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/512.jpg"
+  },
+  {
+    "id": 513,
+    "name": "Жоэль маурани шраб",
+    "category": "Роза",
+    "description": "",
+    "price": 350,
+    "photoUrl": "./images/513.jpg"
+  },
+  {
+    "id": 514,
+    "name": "Гигант Московский",
+    "category": "Малина",
+    "description": "",
+    "price": 220,
+    "photoUrl": "./images/514.jpg"
+  },
+  {
+    "id": 515,
+    "name": "Полька",
+    "category": "Малина",
+    "description": "",
+    "price": 220,
+    "photoUrl": "./images/515.jpg"
+  },
+  {
+    "id": 516,
+    "name": "Полар (Polar)",
+    "category": "Ежевика",
+    "description": "",
+    "price": 400,
+    "photoUrl": "./images/516.jpg"
+  },
+  {
+    "id": 517,
+    "name": "Киова (Kiowa)",
+    "category": "Ежевика",
+    "description": "",
+    "price": 400,
+    "photoUrl": "./images/517.jpg"
+  },
+  {
+    "id": 518,
+    "name": "Таруса",
+    "category": "Малина",
+    "description": "",
+    "price": 500,
+    "photoUrl": "./images/518.jpg"
   }
 ]
